@@ -358,6 +358,8 @@ return [
         'contact_suffix' => '。',
         'form_title' => '發送訊息',
         'form_subtitle' => '請填寫以下表單，我們將儘速與您聯繫。',
+        'form_note_label' => '請注意：',
+        'form_note' => '此電子郵件信箱僅受理新生入學相關諮詢。有關職缺應徵、商業合作或其他無關事項，請洽相關部門。與招生無關的郵件將不予處理或回覆。',
         'name_label' => '中文或英文姓名',
         'name_placeholder' => '請輸入您的姓名',
         'email_input_label' => '電子郵件',

@@ -7,6 +7,10 @@
         <p class="mt-2 text-sm sm:text-base text-slate-600">
             {{ $page['form_subtitle'] ?? 'Silakan isi formulir di bawah ini dan tim kami akan segera menghubungi Anda.' }}
         </p>
+        <p class="mt-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs sm:text-sm leading-relaxed text-amber-800">
+            <strong class="font-semibold">{{ $page['form_note_label'] }}</strong>
+            {{ $page['form_note'] }}
+        </p>
     </div>
 
     {{-- Rate limit error banner --}}

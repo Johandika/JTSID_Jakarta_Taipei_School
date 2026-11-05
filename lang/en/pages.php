@@ -358,6 +358,8 @@ return [
         'contact_suffix' => '.',
         'form_title' => 'Send a Message',
         'form_subtitle' => 'Please fill out the form below and our team will get back to you shortly.',
+        'form_note_label' => 'Please note:',
+        'form_note' => 'This email address is exclusively for new student admission inquiries. Emails regarding job vacancies, business partnerships, or other unrelated matters should be sent to the relevant departments. Emails unrelated to student admissions will not be processed or replied to.',
         'name_label' => 'Full Name',
         'name_placeholder' => 'Enter your full name',
         'email_input_label' => 'Email Address',

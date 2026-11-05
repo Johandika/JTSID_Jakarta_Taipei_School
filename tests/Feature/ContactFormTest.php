@@ -268,6 +268,25 @@ class ContactFormTest extends TestCase
         $this->assertDatabaseCount('contact_messages', 0);
     }
 
+    #[DataProvider('admissionNoteLocales')]
+    public function test_contact_form_explains_that_it_only_handles_admission_inquiries(string $prefix, string $label, string $noteStart): void
+    {
+        $this->get($prefix.'/contact')->assertOk()
+            ->assertSeeInOrder([$label, $noteStart]);
+    }
+
+    /**
+     * @return array<string, array{string, string, string}>
+     */
+    public static function admissionNoteLocales(): array
+    {
+        return [
+            'English' => ['', 'Please note:', 'This email address is exclusively for new student admission inquiries.'],
+            'Indonesian' => ['/id', 'Harap diperhatikan:', 'Alamat email ini khusus untuk pertanyaan penerimaan siswa baru.'],
+            'Traditional Chinese' => ['/zh', '請注意：', '此電子郵件信箱僅受理新生入學相關諮詢。'],
+        ];
+    }
+
     #[DataProvider('admissionSubjectLocales')]
     public function test_contact_page_shows_admission_as_the_only_subject(string $prefix, string $subjectText): void
     {

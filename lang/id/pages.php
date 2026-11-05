@@ -358,6 +358,8 @@ return [
         'contact_suffix' => '.',
         'form_title' => 'Kirim Pesan',
         'form_subtitle' => 'Silakan isi formulir di bawah ini dan tim kami akan segera menghubungi Anda.',
+        'form_note_label' => 'Harap diperhatikan:',
+        'form_note' => 'Alamat email ini khusus untuk pertanyaan penerimaan siswa baru. Email mengenai lowongan kerja, kerja sama bisnis, atau hal lain yang tidak terkait harap dikirim ke departemen terkait. Email yang tidak berkaitan dengan penerimaan siswa tidak akan diproses atau dibalas.',
         'name_label' => 'Nama Lengkap',
         'name_placeholder' => 'Masukkan nama lengkap Anda',
         'email_input_label' => 'Email',
